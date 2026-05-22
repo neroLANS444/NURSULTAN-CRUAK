@@ -1,3 +1,4 @@
 # NURSULTAN-CRUAK
 nursultan crack in 2026!
-ПАРОЛЬ 777
+password in file 777
+
